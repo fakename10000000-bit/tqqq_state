@@ -1,5 +1,14 @@
 {
   "baseline": 86.04,
   "shares_held": 0.0,
-  "log": []
+  "log": [
+    {
+      "timestamp": "2026-06-03T23:05:00Z",
+      "current_price": 84.90,
+      "baseline": 86.04,
+      "action": "HOLD – market closed",
+      "quantity": 0,
+      "shares_held": 0.0
+    }
+  ]
 }
