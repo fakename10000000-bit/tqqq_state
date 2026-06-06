@@ -1,5 +1,15 @@
 {
   "baseline": 86.04,
   "shares_held": 0.0,
-  "log": []
+  "log": [
+    {
+      "timestamp": "2026-06-06T00:00:00Z",
+      "current_price": 71.32,
+      "baseline": 86.04,
+      "action": "HOLD – market closed",
+      "quantity": 0,
+      "new_shares_held": 0.0,
+      "note": "Saturday – market closed. Price 71.32 would have triggered BUY (≤ baseline×0.98=84.32), but no order placed."
+    }
+  ]
 }
